@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weaves | Mood Styling</title>
+  <meta
+    name="description"
+    content="A minimal Weaves shopping concept centered on mood-based styling recommendations from the catalog."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#experience">
+      <span class="brand-mark">W</span>
+      <span class="brand-text">Weaves</span>
+    </a>
+  </header>
+
+  <main class="shell">
+    <section class="experience reveal" id="experience">
+      <p class="eyebrow">Minimal UI/UX Feature</p>
+      <h1>Mood-based shopping that builds a complete look from the catalog.</h1>
+      <p class="intro-copy">
+        The shopper starts with a mood, and the page responds with a full styling recommendation:
+        the featured Weaves product, what to wear it with, and which accessories complete the look.
+        Everything lives in one clean, single-column flow.
+      </p>
+
+      <div class="mood-tabs" role="tablist" aria-label="Shopping moods">
+        <button class="mood-tab active" type="button" data-mood="evening">Evening</button>
+        <button class="mood-tab" type="button" data-mood="work">Work</button>
+        <button class="mood-tab" type="button" data-mood="gift">Gift</button>
+        <button class="mood-tab" type="button" data-mood="travel">Travel</button>
+      </div>
+
+      <article class="look-panel">
+        <div class="look-head">
+          <p class="mood-kicker" id="mood-kicker">Evening mood</p>
+          <h2 id="mood-title">A refined look for dressier plans.</h2>
+          <p class="look-copy" id="mood-copy">
+            The catalog shifts into a polished edit with richer tones, elevated layers, and finishing accessories.
+          </p>
+        </div>
+
+        <div class="hero-product">
+          <div class="product-visual" id="product-visual" aria-hidden="true">
+            <div class="fabric fabric-main"></div>
+            <div class="fabric fabric-layer"></div>
+            <div class="color-pill" id="color-label">Rose Dune</div>
+          </div>
+          <div class="product-copy">
+            <p class="product-label">Featured product</p>
+            <h3 id="product-name">Handwoven Noor Shawl</h3>
+            <p class="product-price" id="product-price">$128</p>
+            <div class="swatch-row" aria-label="Color options">
+              <button class="swatch active" type="button" data-color="Rose Dune" data-hex="#b65f53" aria-label="Rose Dune"></button>
+              <button class="swatch" type="button" data-color="Sage Thread" data-hex="#76866b" aria-label="Sage Thread"></button>
+              <button class="swatch" type="button" data-color="Midnight Loom" data-hex="#344662" aria-label="Midnight Loom"></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="catalog-section">
+          <p class="section-label">What to wear</p>
+          <div class="catalog-grid" id="catalog-grid"></div>
+        </div>
+
+        <div class="catalog-section">
+          <p class="section-label">Accessories to add</p>
+          <div class="catalog-grid accessory-grid" id="accessory-grid"></div>
+        </div>
+
+        <div class="catalog-section summary-section">
+          <p class="section-label">Why this works</p>
+          <div class="summary-card">
+            <strong id="mood-benefit">Gives the shopper a full outfit direction instead of leaving them to style the product alone.</strong>
+            <button class="primary-btn" type="button" id="mood-cta">Shop the evening edit</button>
+          </div>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
